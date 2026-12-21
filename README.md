@@ -20,7 +20,7 @@ See [snapshot notes](SNAPSHOT.md) for the exact differences and verification lim
 **Static showcase migration:** this repository now also contains a standalone
 archive build with dated public market/chart snapshots and a synthetic portfolio.
 It needs no backend, database, login, email or trading service. The domain cutover
-is verified; old infrastructure retirement is still in progress. See
+is verified; the original hosted runtime and database were retired. See
 [migration status](SHOWCASE-MIGRATION.md) for exact receipts and remaining gates.
 
 ## Engineering Highlights
