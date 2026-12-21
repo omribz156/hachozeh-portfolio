@@ -1,7 +1,7 @@
 # Static Showcase Migration
 
 Started: 2026-11-05
-Status: static showcase live on the main domain; infrastructure retirement in progress.
+Status: static showcase live on the main domain; original hosted runtime and database retired.
 
 ## Purpose
 
@@ -31,8 +31,8 @@ must never be included in this repository or deployment.
 - [x] Output privacy/security checks and repository CI.
 - [x] Cloudflare preview verification.
 - [x] Public domain cutover, redirects and share metadata/image verification.
-- [ ] Original infrastructure retirement confirmed in the private ops record.
-- [ ] Final commit/deployment receipts and documented limitations.
+- [x] Original runtime and database retirement confirmed in the private ops record.
+- [x] Static release receipts and documented limitations.
 
 ## Verification Record
 
@@ -149,6 +149,15 @@ privately at 10:22 UTC. No blocker-level integrity failures; historical unresolv
 markets remain preserved. Temporary restore database stopped. Permanent Render
 deletion and live monitor adaptation await owner approvals. Site deployment is
 complete; provider retirement and elimination of all charges are not yet claimed.
+
+## Hosting Update (2026-12-21)
+
+The original hosted application, scheduled jobs and database were removed
+after a fresh recovery archive was restored and verified privately. The static
+showcase still runs independently on Cloudflare Pages. Live browser tests
+covered 37 routes, 14 redirects and three viewport sizes without requests to
+the former API. The provider warnings described above remain separate from
+application behavior.
 
 ## Reproduce
 
